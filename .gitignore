@@ -1,0 +1,10 @@
+# Ignore data
+data/
+
+# Ignore models & outputs
+models/*.pkl
+models/*.csv
+
+# Python cache
+__pycache__/
+.venv/
